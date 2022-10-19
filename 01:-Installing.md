@@ -1,3 +1,11 @@
+# Prerequisites
+
+`NumPy`
+
+`SciPy`
+
+`matplotlib`
+
 # Git
 
 If `/path/to/dir/` is on your `PYTHONPATH` or output from `sys.path()`, you can just clone the repo. 
